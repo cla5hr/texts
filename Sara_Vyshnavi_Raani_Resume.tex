@@ -1,0 +1,142 @@
+%-------------------------
+% Resume in LaTeX
+% For: Sara Vyshnavi Raani
+% Layout: same template as her earlier LaTeX CV, switched to A4
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% One-line section body (skills, interests, languages)
+\newcommand{\resumeLine}[1]{
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{#1}}
+  \end{itemize}
+}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Sara Vyshnavi Raani} \\ \vspace{3pt}
+    \small LL.M. Candidate, Corporate \& Commercial Laws $|$ Enrolled Advocate \\ \vspace{4pt}
+    Hyderabad, Telangana $|$
+    \href{mailto:vyshnaviraani88@gmail.com}{\underline{vyshnaviraani88@gmail.com}} $|$
+    +91 99499 49695 $|$
+    \href{https://www.linkedin.com/in/vyshnavi-raani-sara-057499357/}{\underline{LinkedIn}}
+\end{center}
+
+%-----------PROFILE SUMMARY-----------
+\section{Profile Summary}
+\small{
+Enrolled Advocate pursuing a one-year LL.M. in Corporate and Commercial Laws at NALSAR University of Law, Hyderabad. Six months of legal practice on matters before the High Court of Telangana, R.R. District Court and Hayathnagar Court, with hands-on work in legal research, drafting and client interaction. Seeking to build a career in corporate and commercial law, with a focus on company law and contractual documentation.
+}
+
+%-----------EDUCATION-----------
+\section{Education \& Enrolment}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {NALSAR University of Law}{Hyderabad, Telangana}
+    {Master of Laws (LL.M.), Corporate and Commercial Laws (One-Year Programme)}{2026 -- 2027}
+  \resumeSubheading
+    {Mahatma Gandhi Law College, Osmania University}{Hyderabad, Telangana}
+    {Bachelor of Arts and Bachelor of Laws (B.A. LL.B.)}{2025}
+  \resumeSubheading
+    {Bar Council of Telangana}{Hyderabad, Telangana}
+    {Enrolled Advocate}{2025}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Legal Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Chambers of Adv.~U.V.~Suresh Kumar}{Six Months}
+    {Legal Practice}{Hyderabad, Telangana}
+    \resumeItemListStart
+      \resumeItem{Worked on matters before the High Court of Telangana, R.R. District Court and Hayathnagar Court.}
+      \resumeItem{Assisted in drafting legal notices, affidavits, agreements and case summaries.}
+      \resumeItem{Conducted legal research using Bare Acts and relevant judicial precedents.}
+      \resumeItem{Took part in client interactions; prepared client documentation and case files.}
+      \resumeItem{Attended court proceedings and supported case management.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------KEY SKILLS-----------
+\section{Key Skills}
+\resumeLine{
+  \textbf{Legal:} Legal Research, Case Law Analysis, Drafting (Notices, Agreements, Affidavits, Pleadings), Interpretation of Bare Acts, Client Interaction \\
+  \textbf{Law:} Contract Law, Company Law, Property Law Basics \\
+  \textbf{Tools:} MS Word, Google Docs, Legal Databases
+}
+
+%-----------AREAS OF INTEREST-----------
+\section{Areas of Interest}
+\resumeLine{Corporate and Commercial Law $\cdot$ Company Law $\cdot$ Contractual Documentation}
+
+%-----------LANGUAGES-----------
+\section{Languages}
+\resumeLine{English $\cdot$ Telugu $\cdot$ Hindi}
+
+\end{document}
